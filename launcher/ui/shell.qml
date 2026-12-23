@@ -25,7 +25,7 @@ ShellRoot {
         flags: Qt.Window | Qt.FramelessWindowHint
         color: systemCorners ? "#090909" : "transparent"
         onClosing: Qt.quit()
-        readonly property string rootDir: decodeURIComponent(Qt.resolvedUrl("bridge.py").toString().slice(7))
+        readonly property string rootDir: decodeURIComponent(Qt.resolvedUrl("../backend/bridge.py").toString().slice(7))
         property var items: []
         property string game: "geni:26.2"
         property string soul: "soul"

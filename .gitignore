@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+.venv/
+Borai-2.14.0-Linux-x86_64.zip

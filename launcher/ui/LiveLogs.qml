@@ -18,7 +18,7 @@ Item {
     Process {
         id:reader
         command:["python3","-u",
-                 decodeURIComponent(Qt.resolvedUrl("logtail.py").toString().slice(7)),launcher.game]
+                 decodeURIComponent(Qt.resolvedUrl("../backend/logtail.py").toString().slice(7)),launcher.game]
         running:true
         stdout:SplitParser {
             onRead:data=>{

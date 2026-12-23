@@ -3,12 +3,13 @@ set -eu
 umask 077
 cd -- "$(dirname -- "$(readlink -f -- "$0")")"
 if ! command -v qs >/dev/null 2>&1; then
-    echo "Brak Quickshell (qs). Zobacz START.txt." >&2
+    echo "Brak Quickshell (qs). Zobacz docs/START.txt." >&2
     exit 1
 fi
 if ! python3 -c 'import sys; sys.exit(sys.version_info < (3,11))' 2>/dev/null; then
-    echo "Wymagany jest Python 3.11 lub nowszy. Zobacz START.txt." >&2
+    echo "Wymagany jest Python 3.11 lub nowszy. Zobacz docs/START.txt." >&2
     exit 1
 fi
+bash scripts/restore-font.sh
 export PYTHONDONTWRITEBYTECODE=1
-exec qs -p "$PWD"
+exec qs -p "$PWD/launcher/ui"
