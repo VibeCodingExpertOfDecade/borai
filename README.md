@@ -1,5 +1,9 @@
 # Borai 2.14.0
 
+[![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/crackfee) [![Website](https://img.shields.io/badge/Website-crackfee.xyz-111111?style=for-the-badge&logoColor=white)](https://crackfee.xyz) [![GitHub](https://img.shields.io/badge/GitHub-Borai-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VibeCodingExpertOfDecade/borai)
+
+![Version](https://img.shields.io/badge/Version-2.14.0-24292f?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-x86__64-FCC624?style=flat-square&logo=linux&logoColor=black) ![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-QML-41CD52?style=flat-square&logo=qt&logoColor=white) ![Java](https://img.shields.io/badge/Java-21%20%7C%2025-E76F00?style=flat-square&logo=openjdk&logoColor=white)
+
 A Minecraft Java Edition launcher and mod menu for Linux x86_64.
 
 ## Getting started
