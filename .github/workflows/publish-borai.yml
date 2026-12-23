@@ -3,6 +3,7 @@ on:
   push:
     branches: [main]
     paths: ['.github/workflows/publish-borai.yml']
+  workflow_dispatch:
 permissions:
   contents: write
 concurrency:
@@ -10,29 +11,49 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event.head_commit.message == 'Organize Borai repository and retry v2.14.0 release'
+    if: github.event_name == 'workflow_dispatch' || github.event.head_commit.message == 'Fix SHA-256 checkout and publish Borai 2.14.0'
     runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Checkout SHA-256 repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init --object-format=sha256 .
+          git remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          gh auth setup-git --hostname github.com
+          git fetch --no-tags --depth=1 origin refs/heads/main
+          git checkout -B main FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - name: Restore and verify original archive
+        shell: bash
         run: |
           set -euo pipefail
           cat release-parts/Borai-2.14.0-Linux-x86_64.zip.part* > "$RUNNER_TEMP/Borai-2.14.0-Linux-x86_64.zip"
           echo "19e800872be01ba216c3a227dc8e2539927f134c24a590a47fb73d4a94b1df38  $RUNNER_TEMP/Borai-2.14.0-Linux-x86_64.zip" | sha256sum -c -
           unzip -tq "$RUNNER_TEMP/Borai-2.14.0-Linux-x86_64.zip"
-          bash scripts/restore-font.sh
-      - name: Complete source import
+      - name: Publish ZIP and verify release asset
+        shell: bash
         run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/Borai-2.14.0-Linux-x86_64.zip"
+          if ! gh release view v2.14.0 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create v2.14.0 "$archive" --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "Borai 2.14.0" --notes "Linux x86_64 distribution. Original ZIP verified with SHA-256."
+          else
+            gh release upload v2.14.0 "$archive" --repo "$GITHUB_REPOSITORY" 
+          fi
+          mkdir -p "$RUNNER_TEMP/verify"
+          gh release download v2.14.0 --repo "$GITHUB_REPOSITORY" --pattern 'Borai-2.14.0-Linux-x86_64.zip' --dir "$RUNNER_TEMP/verify"
+          echo "19e800872be01ba216c3a227dc8e2539927f134c24a590a47fb73d4a94b1df38  $RUNNER_TEMP/verify/Borai-2.14.0-Linux-x86_64.zip" | sha256sum -c -
+      - name: Complete source import
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash scripts/restore-font.sh
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add launcher/ui/art/fonts/MaterialSymbolsRounded.ttf
           git rm release-parts/Borai-2.14.0-Linux-x86_64.zip.part* docs/RELEASE-IMPORT.md
           git commit -m "Complete Borai 2.14.0 source import"
           git push origin HEAD:main
-      - name: Create GitHub Release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          gh release create v2.14.0 "$RUNNER_TEMP/Borai-2.14.0-Linux-x86_64.zip" --target "$(git rev-parse HEAD)" --title "Borai 2.14.0" --notes "Linux x86_64 distribution. Original ZIP verified with SHA-256."
