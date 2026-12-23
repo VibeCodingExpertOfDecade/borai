@@ -1,0 +1,45 @@
+BORAI 2.14.0  /  LINUX x86_64
+Launcher i mod menu do Minecraft Java Edition
+
+PIERWSZE URUCHOMIENIE
+1. Rozpakuj cały ZIP. Zachowaj strukturę katalogów.
+2. Otwórz terminal w katalogu Borai i wpisz
+   bash ./launch
+3. Zaloguj się swoim kontem Microsoft z dostępem do Minecraft Java.
+   Możesz też wybrać „Przejdź do launchera” i obejrzeć menu bez logowania.
+4. Wybierz wersję gry i kliknij przycisk odtwarzania. Własny profil jest
+   opcjonalny. Pierwsze uruchomienie wymaga połączenia z internetem.
+
+WYMAGANIA
+• Linux x86_64, Bash, Python 3.11 lub nowszy i Quickshell (polecenie qs)
+  z Qt Quick Controls i obsługą SVG. Interfejs sprawdzono na Quickshell 0.3.2.
+• Minecraft 26.2 i 26.1.2 korzystają z Javy 25. Dla 1.21.11 użyj Javy 21.
+  Ustaw JAVA_HOME lub zapewnij odpowiednią wersję polecenia java w PATH.
+• Opcjonalnie pw-play do dźwięków launchera oraz secret-tool z libsecret
+  i działający Secret Service do zapamiętania konta.
+• Paczka nie zawiera Javy ani plików gry. Launcher pobiera potrzebne pliki
+  gry, Fabric i zależności modów przy pierwszym użyciu.
+• Ta wersja nie jest aplikacją dla Windows ani macOS.
+
+PRYWATNOŚĆ
+Każdy użytkownik zaczyna z trzema podstawowymi wersjami gry. ZIP nie zawiera
+zapisanych kont, sesji, profili użytkownika, światów ani list serwerów.
+Wydanie ZIP zapisuje własne pliki poza katalogiem programu. Przy ponownym
+uruchomieniu na tym samym koncie systemowym korzysta z tych samych danych.
+  Gra i światy     ~/.local/share/BoraiRelease/
+  Stan i profile   ~/.local/state/BoraiRelease/
+  Ustawienia menu  $XDG_STATE_HOME/quickshell/borai-release-menu.ini
+Domyślną lokalizacją XDG_STATE_HOME jest ~/.local/state.
+
+Do logowania służy publiczna rejestracja aplikacji mcauth3. Jej właściciel
+może widzieć informacje o logowaniach w panelu Microsoft. Na ekranie logowania
+można wybrać własne ID aplikacji. Kod urządzenia wpisuj tylko na stronie
+Microsoft. Nie wysyłaj kodu innym osobom. Opcja „Zapamiętaj mnie” używa
+systemowego magazynu kluczy. Aby przekazać launcher dalej, udostępnij
+oryginalny ZIP, bez katalogów z danymi.
+
+CZCIONKI
+Poppins – SIL Open Font License 1.1, art/fonts/OFL.txt
+Material Symbols Rounded – Copyright 2026 Google LLC, Apache License 2.0
+https://github.com/google/material-design-icons
+art/fonts/LICENSE-MaterialSymbols.txt
