@@ -1,0 +1,314 @@
+{
+  "26.2": {
+    "fabric-api": {
+      "file": "fabric-api-0.161.2+26.2.jar",
+      "size": 2574552,
+      "sha512": "65591eb493e3061a1b1a626ccd97af6f40cf7d5884eea1a7ec98200b026028090ab9b922ad1f4287a1e4ada213979f928467dc474ad70e655c1a48ef462f8271",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/DObWGuFb/fabric-api-0.161.2%2B26.2.jar"
+    },
+    "sodium": {
+      "file": "sodium-fabric-0.9.2+mc26.2.jar",
+      "size": 1885572,
+      "sha512": "9b7a7aade8824543ce2a804fddfd04e37f57d1f91c00574e7dc87e554eb1835d888313ee6f715a7599bd729840cf01fd74e02aeae87b4e5a3c10c34a016e407c",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/xJZxADzI/sodium-fabric-0.9.2%2Bmc26.2.jar"
+    },
+    "lithium": {
+      "file": "lithium-fabric-0.25.3+mc26.2.jar",
+      "size": 912850,
+      "sha512": "148b638f3c6229fbaf487120a2344a0af5e411a5aa6533d5db9d75da0a8c0d8304f63eb4cca13f4d03b2c9b4c23d559dd74c1d832422ef8a3087bd005e62a8bd",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/f7vZ0VWU/lithium-fabric-0.25.3%2Bmc26.2.jar"
+    },
+    "ferritecore": {
+      "file": "ferritecore-9.0.0-fabric.jar",
+      "size": 72677,
+      "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+    },
+    "immediatelyfast": {
+      "file": "ImmediatelyFast-Fabric-1.16.6+26.2.jar",
+      "size": 108472,
+      "sha512": "dc7950874ae3451af60e279292d60d87050744cfb730155dfa66e161b8fc3365351d99139d39f27606394f218616a6c3a26dd968725a00cc44f1b8ca3f54ea44",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/PzdmDwx6/ImmediatelyFast-Fabric-1.16.6%2B26.2.jar"
+    },
+    "entityculling": {
+      "file": "entityculling-fabric-1.12.3-mc26.2.jar",
+      "size": 1525474,
+      "sha512": "38c8648762062722f510ff7c61cba6e5c03dbaa601566d9752611eb699964a21637de6ffb910337cc173cf35cb28f8ecf6be34394e27b6722a00175b77335f44",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/Ninn8CgH/entityculling-fabric-1.12.3-mc26.2.jar"
+    },
+    "sodium-extra": {
+      "file": "sodium-extra-fabric-0.9.5+mc26.2.jar",
+      "size": 502161,
+      "sha512": "bba7dbd8aeae0c6ae9b2f94f2899b2a6bd05be498c90959727f8e4fc515f85946ebcc9704ae0c29fa34c56ad755a66fd7815e8d27779eddb4decccc1723c7eae",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/GJjGKm2A/sodium-extra-fabric-0.9.5%2Bmc26.2.jar"
+    },
+    "modmenu": {
+      "file": "modmenu-20.0.5.jar",
+      "size": 858928,
+      "sha512": "2b33d7977575428211a9ed9c9a26da68e862475d2e3ba6439758557cd9579c48672549a721b4978e953b5ab420cc1fc9de84642f71ef5e4bbd2d97b56fa72a5f",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/tYTaNv6M/modmenu-20.0.5.jar"
+    },
+    "modernfix": {
+      "file": "modernfix-5.27.21-build.1.jar",
+      "size": 1173968,
+      "sha512": "29748d1008fc6d5483cf66b3180bcce761207b3978a8ee76cbf85a0cc96c2ae149da14b107a5d897dafbcb2ebff831894fcad27c9648f1f979e3ee4f5bd0e7fd",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/L57PZeYe/modernfix-5.27.21-build.1.jar"
+    },
+    "scalablelux": {
+      "file": "ScalableLux-0.2.1+fabric.2b08348-all.jar",
+      "size": 183405,
+      "sha512": "46cc3df58ad2723fb7f925da0e380e22481e15ceb0e61fbd7947f48d2902e7a67ae4d2d22df4faab4e3140ccf79aa9f59d91ec9959bd6e2afbf0fb90970a02fc",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/FuGn0NlI/ScalableLux-0.2.1%2Bfabric.2b08348-all.jar"
+    },
+    "vmp": {
+      "file": "vmp-fabric-mc26.2-0.2.0+beta.7.237-all.jar",
+      "size": 410793,
+      "sha512": "091c42ca2892db173d92d866ffa2e421f527cf952bee9e5bbfa5c3c4c375638691073c2b37c48006b7f0ecc83bba21bc0dbfb39027e45197bd34bb6126a2ddb4",
+      "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/HvWbv5xG/vmp-fabric-mc26.2-0.2.0%2Bbeta.7.237-all.jar"
+    },
+    "cull-fewer-leaves": {
+      "file": "cull-fewer-leaves-1.1.3+26.1-fabric.jar",
+      "size": 408514,
+      "sha512": "0d6ad02b7d8e4a6a6c9eff0a1fe9987f14c1fe85c29da61d9ea03ae6f1d36d4d907686ee6055543e6bd296d649c4f5155f0cd88d4147262c4eb37da038e2a610",
+      "url": "https://cdn.modrinth.com/data/alhWWxax/versions/i9qer0In/cull-fewer-leaves-1.1.3%2B26.1-fabric.jar"
+    },
+    "debugify": {
+      "file": "debugify-26.2.0.1.jar",
+      "size": 371602,
+      "sha512": "83ab90cdabee7e9994a8ef80be9ede971a8508157f176a61b5e13b34cb38d68f8d3f245946822bffcd32c064257da59ced8a438ed5f681ec9721255b7f4f434d",
+      "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/p9lCmVmH/debugify-26.2.0.1.jar"
+    },
+    "languagereload": {
+      "file": "language-reload-1.7.8+26.2.jar",
+      "size": 79500,
+      "sha512": "a52f0276f737bec32374a9db82677411483854ccb700502db8b9d8d9074d47408a8c3cbb44dc858b1192f58d5a59aa98031416876cc91d5ad5ae18fc03f33468",
+      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/doGx6rSt/language-reload-1.7.8%2B26.2.jar"
+    },
+    "appleskin": {
+      "file": "appleskin-fabric-mc26.2-3.0.10.jar",
+      "size": 181627,
+      "sha512": "ddf31d8fe239f66760632606221a9ea55d31907a9f7f8667331929cad348457ec2199cb90d410ee1a06e36bafc01a3bf152a06fd3c9b9e46f50841240875832b",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/uo5bAN1Y/appleskin-fabric-mc26.2-3.0.10.jar"
+    },
+    "cloth-config": {
+      "file": "cloth-config-26.2.171.jar",
+      "size": 1136028,
+      "sha512": "b6c9b7dcf5775887d8416c7741372967a48bbad526ededd147e1814153893f8d9265d451023f543540719b6768a8c9d5ffba57abaccffb6fa12832a9bc5f9eb3",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/22sdCgYy/cloth-config-26.2.171.jar"
+    },
+    "viafabric": {
+      "file": "ViaFabric-0.4.22+207-26.x.jar",
+      "size": 6110107,
+      "sha512": "5001676b8134161d47d80c5fd5a98fe15713c20c760c41c49bb5ffadb50fe55215404c3efaed806fb27554374145471dc4a9fe249e3d0622d968f34fa961a95f",
+      "url": "https://cdn.modrinth.com/data/YlKdE5VK/versions/8NaOQVJH/ViaFabric-0.4.22%2B207-26.x.jar"
+    }
+  },
+  "26.1.2": {
+    "fabric-api": {
+      "file": "fabric-api-0.155.5+26.1.2.jar",
+      "size": 2521361,
+      "sha512": "297dca1f8aa84856cf828704da4507c538d2d81242b28ccac75729de72a4fcbd0bde724e8909d4fb95b47311a17fa391d1e81112594af25bfa1093801c78a6ff",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/eWibLX0f/fabric-api-0.155.5%2B26.1.2.jar"
+    },
+    "sodium": {
+      "file": "sodium-fabric-0.9.2+mc26.1.2.jar",
+      "size": 1940135,
+      "sha512": "9a3cbc8111979fb2cada74d4df24867f4a8a76053b28d76796f0d1c9156cfc96c4f7d88b07072aea8d9574d46b5bc3ebf3b4d23c09c501f0089ee37681743475",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/tZQ3jqnf/sodium-fabric-0.9.2%2Bmc26.1.2.jar"
+    },
+    "lithium": {
+      "file": "lithium-fabric-0.24.7+mc26.1.2.jar",
+      "size": 912821,
+      "sha512": "37240bdbf93c19fdc6aa632d89223639f0ef9d923ee1793b33d624946b0482cc972834049ed07d71db3494e16c9de68e755937aac7c4ac5d7291bd38c1425899",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Oqq8TOAV/lithium-fabric-0.24.7%2Bmc26.1.2.jar"
+    },
+    "ferritecore": {
+      "file": "ferritecore-9.0.0-fabric.jar",
+      "size": 72677,
+      "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar"
+    },
+    "immediatelyfast": {
+      "file": "ImmediatelyFast-Fabric-1.15.4+26.1.jar",
+      "size": 316342,
+      "sha512": "8f386e2297e2191810f86b4e36e3ce9e52e8dcf731ea9092d9c543d929950f03bbdfd1035f8d5d2cce4fa7891d0491a48731e9ae509b89e2934989c8e34557a9",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/5zROBArX/ImmediatelyFast-Fabric-1.15.4%2B26.1.jar"
+    },
+    "entityculling": {
+      "file": "entityculling-fabric-1.12.3-mc26.1.jar",
+      "size": 1523496,
+      "sha512": "540236483cd7d7aaaad6abb92ff036790f6cffbea6b1a30582c656bd7524b3f1c78ecaaa8b632dde026a45e5e15beab386a361169650b3d4d9940465252707f2",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/kqX6zOWX/entityculling-fabric-1.12.3-mc26.1.jar"
+    },
+    "sodium-extra": {
+      "file": "sodium-extra-fabric-0.9.5+mc26.1.2.jar",
+      "size": 495975,
+      "sha512": "f7415f9a0ea811c538f3a9d4e1cbbe897f433049184ceee1dcfea4b80f78aa8f8ba1edfa96f5d3fd75fbd40488653b5952288cbff61a6654f5d00732d5a517f2",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/nP6HUWD1/sodium-extra-fabric-0.9.5%2Bmc26.1.2.jar"
+    },
+    "modmenu": {
+      "file": "modmenu-18.0.2.jar",
+      "size": 859999,
+      "sha512": "37393e1d4a23a548463e92eb0687af69034ee7c308bd1d2d27d78df0292f124c4463f19d4b53128b59cda4e02d01d7ae09f06456d10abde19b6e450163e50e97",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/ZJ6YTrMY/modmenu-18.0.2.jar"
+    },
+    "modernfix": {
+      "file": "modernfix-5.27.21-build.1.jar",
+      "size": 717194,
+      "sha512": "7de768165d64c7ceeba3b96b51eec35ec50b15477019064e9790eb5343a239c9fec32def8d1cdf426f5c9fc38dc3211fe5de1af8e89ab986e44dbfdc2a185a2e",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/jK7n7zAs/modernfix-5.27.21-build.1.jar"
+    },
+    "scalablelux": {
+      "file": "ScalableLux-0.2.0+fabric.2b63825-all.jar",
+      "size": 183504,
+      "sha512": "48565a4d8a1cbd623f0044086d971f2c0cf1c40e1d0b6636a61d41512f4c1c1ddff35879d9dba24b088a670ee254e2d5842d13a30b6d76df23706fa94ea4a58b",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/gYbHVCz8/ScalableLux-0.2.0%2Bfabric.2b63825-all.jar"
+    },
+    "vmp": {
+      "file": "vmp-fabric-mc26.1.2-0.2.0+beta.7.235-all.jar",
+      "size": 410938,
+      "sha512": "0f79e4b32d4eab64805349e9da440642304f9fdf6c2cdf7eeba5e7ebd2008de935e2aa3ee12d64e095e32bf05b77a4d988e38acc738d0130036e88f9eabb8825",
+      "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/DQac2BGf/vmp-fabric-mc26.1.2-0.2.0%2Bbeta.7.235-all.jar"
+    },
+    "cull-fewer-leaves": {
+      "file": "cull-fewer-leaves-1.1.3+26.1-fabric.jar",
+      "size": 408514,
+      "sha512": "0d6ad02b7d8e4a6a6c9eff0a1fe9987f14c1fe85c29da61d9ea03ae6f1d36d4d907686ee6055543e6bd296d649c4f5155f0cd88d4147262c4eb37da038e2a610",
+      "url": "https://cdn.modrinth.com/data/alhWWxax/versions/i9qer0In/cull-fewer-leaves-1.1.3%2B26.1-fabric.jar"
+    },
+    "debugify": {
+      "file": "debugify-26.1.2.3.jar",
+      "size": 367957,
+      "sha512": "14a451a3a14133f6211ed562426571f3f9a804b8b38da0ece0f8cfa513894b7467ec8640c3381e266920206fecc07ea1328d2b6d69237c0102aa45739108f2ca",
+      "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/XhYY56c0/debugify-26.1.2.3.jar"
+    },
+    "languagereload": {
+      "file": "language-reload-1.7.8+26.1.2.jar",
+      "size": 78883,
+      "sha512": "6667319a3f70cdd022aef69c1f63f9f45403433e7ada943d8f0b08187504a6d578a7af117c632b045277d6827107e3da692af9c7dba7016e7dfae09ae808160a",
+      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/czZ5NaSe/language-reload-1.7.8%2B26.1.2.jar"
+    },
+    "appleskin": {
+      "file": "appleskin-fabric-mc26.1.2-3.0.10.jar",
+      "size": 181584,
+      "sha512": "eacb134cc9e03a4fd870c3e75fedd3fba6ef9bf1611dcff5b89f0d35b22bda5709f085436ac071c018cf7d3e5a54c9783477c4f091d4ded74deb5292f25f5644",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/zLlqqiTA/appleskin-fabric-mc26.1.2-3.0.10.jar"
+    },
+    "cloth-config": {
+      "file": "cloth-config-26.1.170.jar",
+      "size": 1136217,
+      "sha512": "78b51350a9a34a24f560587549a9ac63ce07b616f86cbfb80c27e68ae454cf8fc267dd6149142988fb321592ba2751d49915583cfdae7dffd4be16a0b54e1000",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/otcy0WYn/cloth-config-26.1.170.jar"
+    },
+    "viafabric": {
+      "file": "ViaFabric-0.4.22+207-26.x.jar",
+      "size": 6110107,
+      "sha512": "5001676b8134161d47d80c5fd5a98fe15713c20c760c41c49bb5ffadb50fe55215404c3efaed806fb27554374145471dc4a9fe249e3d0622d968f34fa961a95f",
+      "url": "https://cdn.modrinth.com/data/YlKdE5VK/versions/8NaOQVJH/ViaFabric-0.4.22%2B207-26.x.jar"
+    }
+  },
+  "1.21.11": {
+    "fabric-api": {
+      "file": "fabric-api-0.141.7+1.21.11.jar",
+      "size": 2426111,
+      "sha512": "23758d496268e905b228311dd61fe1c5409323f5ae703d618bce47f50553d1bd882aec218a831079ebf98702646a5f1e12a2c50746a6a1e04c0ddccd8f267487",
+      "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/aBAd8A8F/fabric-api-0.141.7%2B1.21.11.jar"
+    },
+    "sodium": {
+      "file": "sodium-fabric-0.8.15+mc1.21.11.jar",
+      "size": 1915377,
+      "sha512": "3b1b7f8616e65abeff433f7f104b58aa23ae8dc600452bbf44fc31fa384732a5d006df332dfb9784cf2a2eac220fc48ebc7547c023ad564f404a034b4b20fdb5",
+      "url": "https://cdn.modrinth.com/data/AANobbMI/versions/YDluZZCl/sodium-fabric-0.8.15%2Bmc1.21.11.jar"
+    },
+    "lithium": {
+      "file": "lithium-fabric-0.21.4+mc1.21.11.jar",
+      "size": 900462,
+      "sha512": "f14a5c3d2fad786347ca25083f902139694f618b7c103947f2fd067a7c5ee88a63e1ef8926f7d693ea79ed7d00f57317bae77ef9c2d630bf5ed01ac97a752b94",
+      "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/Ow7wA0kG/lithium-fabric-0.21.4%2Bmc1.21.11.jar"
+    },
+    "ferritecore": {
+      "file": "ferritecore-8.2.0-fabric.jar",
+      "size": 80138,
+      "sha512": "3210926a82eb32efd9bcebabe2f6c053daf5c4337eebc6d5bacba96d283510afbde646e7e195751de795ec70a2ea44fef77cb54bf22c8e57bb832d6217418869",
+      "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/Ii0gP3D8/ferritecore-8.2.0-fabric.jar"
+    },
+    "immediatelyfast": {
+      "file": "ImmediatelyFast-Fabric-1.14.4+1.21.11.jar",
+      "size": 310833,
+      "sha512": "d8e22ec825a94e10aed6d2b3da258eed2517b86f67c8ef1f5a8cb014ca96227c6d52223c33e39dafefc0ecd3223d87fd13348a9ea8286c1271d3de952586cf27",
+      "url": "https://cdn.modrinth.com/data/5ZwdcRci/versions/H6kGSQ5g/ImmediatelyFast-Fabric-1.14.4%2B1.21.11.jar"
+    },
+    "entityculling": {
+      "file": "entityculling-fabric-1.12.3-mc1.21.11.jar",
+      "size": 1546562,
+      "sha512": "9a69ae25c533997be328954819393c58ec33682f9d3d0eae5fe006753542e1708e8146298a800170a27c128444d434479e5d97963be66fee30131ed47e04dbdf",
+      "url": "https://cdn.modrinth.com/data/NNAgCjsB/versions/TEVSrwME/entityculling-fabric-1.12.3-mc1.21.11.jar"
+    },
+    "sodium-extra": {
+      "file": "sodium-extra-fabric-0.9.6+mc1.21.11.jar",
+      "size": 487570,
+      "sha512": "71ab2ff88c5dfcd1908cdda802f4e84c9e5c82187a14c3fc3f8a9841eea80053a68e4e10d142144780198c3c0cfce8872bd64de295ad3d5dde08e068661b6ae3",
+      "url": "https://cdn.modrinth.com/data/PtjYWJkn/versions/FHJKuXxl/sodium-extra-fabric-0.9.6%2Bmc1.21.11.jar"
+    },
+    "modmenu": {
+      "file": "modmenu-17.0.1.jar",
+      "size": 960882,
+      "sha512": "cb68cc39c8da66d05a1d2054a0e7b62144881e0cdb5fd681bc4f337b1313fafac394246f4e0aa0c4b6343db9e9750250a00c1bb72689b762da685ce1ccfee51f",
+      "url": "https://cdn.modrinth.com/data/mOgUt4GM/versions/cLkYaVuL/modmenu-17.0.1.jar"
+    },
+    "modernfix": {
+      "file": "modernfix-5.26.3-build.2.jar",
+      "size": 630900,
+      "sha512": "81c991b1ab4e13a68cf79c25cd39cd3073348907ec002745c030d6a5d26fe5abd6eab1d35325e66acccdada2b78786c742581bd92e4e8ad9f3a424a0e98fe006",
+      "url": "https://cdn.modrinth.com/data/TjSm1wrD/versions/QrRIY2rV/modernfix-5.26.3-build.2.jar"
+    },
+    "scalablelux": {
+      "file": "ScalableLux-0.1.6+fabric.c25518a-all.jar",
+      "size": 182846,
+      "sha512": "729515c1e75cf8d9cd704f12b3487ddb9664cf9928e7b85b12289c8fbbc7ed82d0211e1851375cbd5b385820b4fedbc3f617038fff5e30b302047b0937042ae7",
+      "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/PV9KcrYQ/ScalableLux-0.1.6%2Bfabric.c25518a-all.jar"
+    },
+    "vmp": {
+      "file": "vmp-fabric-mc1.21.11-0.2.0+beta.7.228-all.jar",
+      "size": 414882,
+      "sha512": "0bc09f353bcadd6810f8fd50cd59cfcd3d76e37fc9a75909f65ef6689336395f3b852b598a754fc5ddca4fa4feda59cde38624d2a6de322f0f104eaa68e28620",
+      "url": "https://cdn.modrinth.com/data/wnEe9KBa/versions/UewvbtTL/vmp-fabric-mc1.21.11-0.2.0%2Bbeta.7.228-all.jar"
+    },
+    "cull-fewer-leaves": {
+      "file": "cull-fewer-leaves-1.1.2+1.21.11-fabric.jar",
+      "size": 410006,
+      "sha512": "e49739f3615b38b69b4d6e21842c095a10d9e64e314515e881f25cef1d47470733588277a8fdb565db059229c6234eb40970d77e8a50fe33864aa73c513fb8e7",
+      "url": "https://cdn.modrinth.com/data/alhWWxax/versions/wV9V8Iww/cull-fewer-leaves-1.1.2%2B1.21.11-fabric.jar"
+    },
+    "debugify": {
+      "file": "debugify-1.21.11+1.2.jar",
+      "size": 379984,
+      "sha512": "763d64b7ae392e19384fbc5d70cfd48f6444d49ef38a43174c98406e741b305eff0bbe35652364b68a4ae489dfb376f919e9c963117633261bcd18a7f214ff74",
+      "url": "https://cdn.modrinth.com/data/QwxR6Gcd/versions/eY6cliLn/debugify-1.21.11%2B1.2.jar"
+    },
+    "languagereload": {
+      "file": "language-reload-1.7.7+1.21.11.jar",
+      "size": 77177,
+      "sha512": "9524eac303b875382fabba4ae15e70408c668daa3ed9ffbee2a538b57c55e890a178d36899cfc369c20c8f19a7aaa6b07b8f5dd83f346ed5e78122bcb3b20198",
+      "url": "https://cdn.modrinth.com/data/uLbm7CG6/versions/rJRsdV10/language-reload-1.7.7%2B1.21.11.jar"
+    },
+    "appleskin": {
+      "file": "appleskin-fabric-mc1.21.11-3.0.8.jar",
+      "size": 180107,
+      "sha512": "d32206cb8d6fac7f0b579f7269203135777283e1639ccb68f8605e9f5469b5b54305fd36ba82c64b48b89ae4f1a38501bfb5827284520c3ec622d95edcfa34de",
+      "url": "https://cdn.modrinth.com/data/EsAfCjCV/versions/59ti1rvg/appleskin-fabric-mc1.21.11-3.0.8.jar"
+    },
+    "cloth-config": {
+      "file": "cloth-config-21.11.169-fabric.jar",
+      "size": 1149266,
+      "sha512": "c3be6c1c8a94c69a888b5694e88dfece1e4512944bc32b7ca03f9ff0dbff056c52794598348b661064e68443e973647db76536431c11322a9d66875105ae4d0d",
+      "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/H5PKdRcX/cloth-config-21.11.169-fabric.jar"
+    },
+    "viafabric": {
+      "file": "ViaFabric-1.21.11-lQ51eydS.jar",
+      "size": 6453065,
+      "sha512": "bc4f061567006f37c4a7d0c08b5d12c8f52c9afb6bcadc9f5a56d592b8c859dba8e00b6097e1f5c2db4398b6a105e5196d8f7dd3f77e42038a104193b8cb5c33",
+      "modrinth_version": "lQ51eydS"
+    }
+  }
+}
