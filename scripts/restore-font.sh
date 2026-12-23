@@ -4,7 +4,7 @@ cd -- "$(dirname -- "$(readlink -f -- "$0")")/.."
 font="launcher/ui/art/fonts/MaterialSymbolsRounded.ttf"
 if [[ -f "$font" ]]; then exit 0; fi
 if ! command -v unzip >/dev/null || ! command -v sha256sum >/dev/null; then
-    echo "Do odtworzenia czcionki potrzebne są unzip i sha256sum." >&2
+    echo "Restoring the font requires unzip and sha256sum." >&2
     exit 1
 fi
 tmp="$(mktemp -d)"

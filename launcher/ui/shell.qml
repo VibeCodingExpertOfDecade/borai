@@ -39,7 +39,7 @@ ShellRoot {
             location: StandardPaths.writableLocation(StandardPaths.StateLocation)+"/borai-release-menu.ini"
             property bool sound:false
             property bool gameSounds:true
-            property bool english:false
+            property bool english:true
             property int waterSpeed:2
             property bool mist:true
             property bool specks:true

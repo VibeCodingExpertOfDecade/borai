@@ -1,45 +1,48 @@
-BORAI 2.14.0  /  LINUX x86_64
-Launcher i mod menu do Minecraft Java Edition
+BORAI 2.14.0 / LINUX x86_64
+Launcher and mod menu for Minecraft Java Edition
 
-PIERWSZE URUCHOMIENIE
-1. Rozpakuj cały ZIP. Zachowaj strukturę katalogów.
-2. Otwórz terminal w katalogu Borai i wpisz
+GETTING STARTED
+1. Download and extract the complete ZIP or clone the repository. Keep the
+   directory structure intact.
+2. Open a terminal in the Borai directory and run:
    bash ./launch
-3. Zaloguj się swoim kontem Microsoft z dostępem do Minecraft Java.
-   Możesz też wybrać „Przejdź do launchera” i obejrzeć menu bez logowania.
-4. Wybierz wersję gry i kliknij przycisk odtwarzania. Własny profil jest
-   opcjonalny. Pierwsze uruchomienie wymaga połączenia z internetem.
+3. Sign in with a Microsoft account that has access to Minecraft Java.
+   You can also select "Open launcher" to explore the menu without signing in.
+4. Choose a Minecraft version and press Play. Creating a custom profile is
+   optional. The first launch requires an internet connection.
 
-WYMAGANIA
-• Linux x86_64, Bash, Python 3.11 lub nowszy i Quickshell (polecenie qs)
-  z Qt Quick Controls i obsługą SVG. Interfejs sprawdzono na Quickshell 0.3.2.
-• Minecraft 26.2 i 26.1.2 korzystają z Javy 25. Dla 1.21.11 użyj Javy 21.
-  Ustaw JAVA_HOME lub zapewnij odpowiednią wersję polecenia java w PATH.
-• Opcjonalnie pw-play do dźwięków launchera oraz secret-tool z libsecret
-  i działający Secret Service do zapamiętania konta.
-• Paczka nie zawiera Javy ani plików gry. Launcher pobiera potrzebne pliki
-  gry, Fabric i zależności modów przy pierwszym użyciu.
-• Ta wersja nie jest aplikacją dla Windows ani macOS.
+REQUIREMENTS
+- Linux x86_64, Bash, Python 3.11 or later, and Quickshell (the qs command)
+  with Qt Quick Controls and SVG support. The original interface was tested
+  with Quickshell 0.3.2.
+- Minecraft 26.2 and 26.1.2 require Java 25. For 1.21.11, use Java 21.
+  Set JAVA_HOME or make the appropriate java command available in PATH.
+- Optional: pw-play for launcher sounds, and secret-tool from libsecret
+  with a working Secret Service for remembering your account.
+- The package does not include Java or Minecraft game files. The launcher
+  downloads the required game files, Fabric and mod dependencies on first use.
+- This release is not a Windows or macOS application.
 
-PRYWATNOŚĆ
-Każdy użytkownik zaczyna z trzema podstawowymi wersjami gry. ZIP nie zawiera
-zapisanych kont, sesji, profili użytkownika, światów ani list serwerów.
-Wydanie ZIP zapisuje własne pliki poza katalogiem programu. Przy ponownym
-uruchomieniu na tym samym koncie systemowym korzysta z tych samych danych.
-  Gra i światy     ~/.local/share/BoraiRelease/
-  Stan i profile   ~/.local/state/BoraiRelease/
-  Ustawienia menu  $XDG_STATE_HOME/quickshell/borai-release-menu.ini
-Domyślną lokalizacją XDG_STATE_HOME jest ~/.local/state.
+PRIVACY
+Each user starts with three standard Minecraft versions. The ZIP does not
+contain saved accounts, sessions, user profiles, worlds or server lists.
+The ZIP release stores its data outside the application directory. On subsequent
+launches under the same operating system account, it uses the same data.
+  Game files and worlds  ~/.local/share/BoraiRelease/
+  State and profiles     ~/.local/state/BoraiRelease/
+  Menu settings          $XDG_STATE_HOME/quickshell/borai-release-menu.ini
+The default XDG_STATE_HOME is ~/.local/state.
 
-Do logowania służy publiczna rejestracja aplikacji mcauth3. Jej właściciel
-może widzieć informacje o logowaniach w panelu Microsoft. Na ekranie logowania
-można wybrać własne ID aplikacji. Kod urządzenia wpisuj tylko na stronie
-Microsoft. Nie wysyłaj kodu innym osobom. Opcja „Zapamiętaj mnie” używa
-systemowego magazynu kluczy. Aby przekazać launcher dalej, udostępnij
-oryginalny ZIP, bez katalogów z danymi.
+Sign-in uses the public mcauth3 app registration. Its owner may be able to
+see sign-in information in the Microsoft dashboard. You can select your own
+application ID on the sign-in screen. Enter device codes only on Microsoft's
+website, and never share them with anyone. The "Remember me" feature uses the
+system keyring. To share the launcher, distribute the original ZIP without
+any user data directories.
 
-CZCIONKI
-Poppins – SIL Open Font License 1.1, art/fonts/OFL.txt
-Material Symbols Rounded – Copyright 2026 Google LLC, Apache License 2.0
+FONTS
+Poppins - SIL Open Font License 1.1, art/fonts/OFL.txt
+Material Symbols Rounded - Copyright 2026 Google LLC, Apache License 2.0
 https://github.com/google/material-design-icons
 art/fonts/LICENSE-MaterialSymbols.txt
+In the source repository, those files are under launcher/ui/art/fonts/.
